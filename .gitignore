@@ -1,0 +1,22 @@
+# Byte-compiled / Python variables
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PySpark / Java logs
+*.log
+metastore_db/
+derby.log
+
+# Large Datasets (Raw CSV and Parquet)
+online_retail_II.csv
+data/raw/
+data/processed/
+
+# Models
+models/pytorch_customer_net.pth
+
+# OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
